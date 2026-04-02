@@ -1,0 +1,98 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+}
+
+/* Main container */
+.main {
+  width: 300px;
+  background: #222;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Display */
+#display {
+  height: 70px;
+  background: #000;
+  color: #0f0;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+}
+
+/* Buttons container */
+.new {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Buttons */
+.btn {
+  height: 60px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  background: #333;
+  color: #fff;
+  transition: 0.2s;
+}
+
+/* Hover effect */
+.btn:hover {
+  background: #444;
+  transform: scale(1.05);
+}
+
+/* Click effect */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Operator buttons */
+.opr {
+  background: #ff9500;
+  color: white;
+}
+
+.opr:hover {
+  background: #e08900;
+}
+
+/* Equal button special */
+.btn[value="="] {
+  background: #00c853;
+}
+
+.btn[value="="]:hover {
+  background: #00a844;
+}
+
+/* Clear button */
+.btn[value="C"] {
+  background: #ff3b30;
+}
+
+.btn[value="C"]:hover {
+  background: #d32f2f;
+}
